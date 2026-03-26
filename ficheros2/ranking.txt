@@ -1,0 +1,4 @@
+Miguel:25
+Evis:20
+Abderraman:15
+David:10

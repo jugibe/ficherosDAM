@@ -1,0 +1,27 @@
+Personas:
+[
+  {
+    "nombre": "Juan",
+    "edad": 19
+  },
+  {
+    "nombre": "Maria",
+    "edad": 20
+  },
+  {
+    "nombre": "Antonio",
+    "edad": 35
+  },
+  {
+    "nombre": "Rafa",
+    "edad": 17
+  },
+  {
+    "nombre": "Marta",
+    "edad": 24
+  },
+ {
+    "nombre": "Manuel",
+    "edad": 98
+  }
+]
